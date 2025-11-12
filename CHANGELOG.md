@@ -4,6 +4,11 @@ All significant changes (incl. versioning) are documented here.
 
 ## [Unreleased](https://git-dev.solingen.de/smartcityapp/modules/oscawasteui-ios/-/releases)
 
+## [1.6.4](https://git-dev.solingen.de/smartcityapp/modules/oscawasteui-ios/-/tags/1.6.4)
+
+### Fixed
+- Issues due to recent XCode update
+
 ## [1.6.3](https://git-dev.solingen.de/smartcityapp/modules/oscawasteui-ios/-/tags/1.6.3)
 
 ### Changed
